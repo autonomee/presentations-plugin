@@ -1,0 +1,25 @@
+{
+  "name": "presentations",
+  "version": "2.0.0",
+  "description": "Generate presentations in HTML (Reveal.js) or PPTX with AI-generated images. One-pass restyle: swap every image to a completely different visual style in one command.",
+  "author": "Goda Go",
+  "homepage": "https://github.com/autonomee/presentations-plugin",
+  "license": "MIT",
+  "keywords": [
+    "presentations",
+    "slides",
+    "reveal.js",
+    "pptx",
+    "powerpoint",
+    "ai-images",
+    "restyle",
+    "pitch-deck"
+  ],
+  "components": {
+    "skills": ["skills/presentations"],
+    "commands": ["commands/presentation.md"]
+  },
+  "claude": {
+    "minVersion": "1.0.0"
+  }
+}

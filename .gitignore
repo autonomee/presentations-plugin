@@ -1,0 +1,7 @@
+node_modules/
+bun.lock
+.env
+*.pptx
+images-*/
+manifest*.json
+presentation.json
